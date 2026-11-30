@@ -200,7 +200,12 @@ const translations = {
       lazarusAmz1Btn: "Libro 1 (ES) ↗",
       lazarusAmz1Url: "https://www.amazon.es/dp/B0HLSQKMR1",
       lazarusAmz2Btn: "Libro 2 (ES) ↗",
-      lazarusAmz2Url: "https://www.amazon.es/dp/B0HLSTMRWC"
+      lazarusAmz2Url: "https://www.amazon.es/dp/B0HLSTMRWC",
+      brainTitle: "TaosBrain — Portal Educativo IT",
+      brainSub: "Blog & Plataforma de Formación Tecnológica · Creador y Autor",
+      brainDesc: "Plataforma educativa y blog técnico sobre Inteligencia Artificial, desarrollo Backend/Frontend, DevOps, arquitectura de software y negocio tecnológico. Diseñado como una guía moderna, visual y multilingüe.",
+      brainWebBtn: "Visitar TaosBrain ↗",
+      brainGhBtn: "Repositorio GitHub ↗"
     },
     contact: {
       tag: "Contacto Directo",
@@ -399,7 +404,12 @@ const translations = {
       lazarusAmz1Btn: "Book 1 (EN) ↗",
       lazarusAmz1Url: "https://www.amazon.com/dp/B0HMFQVSF2",
       lazarusAmz2Btn: "Book 2 (EN) ↗",
-      lazarusAmz2Url: "https://www.amazon.com/dp/B0HMF7GWZD"
+      lazarusAmz2Url: "https://www.amazon.com/dp/B0HMF7GWZD",
+      brainTitle: "TaosBrain — IT Learning Hub",
+      brainSub: "Tech Learning Blog & Knowledge Hub · Creator & Author",
+      brainDesc: "Educational platform and technical knowledge hub covering Artificial Intelligence, Backend/Frontend development, DevOps, software architecture, and tech business. Designed as a modern, multi-language learning guide.",
+      brainWebBtn: "Visit TaosBrain ↗",
+      brainGhBtn: "GitHub Repository ↗"
     },
     contact: {
       tag: "Direct Contact",
@@ -644,6 +654,12 @@ function setLanguage(lang) {
     lazarusAmz2.href = t.projects.lazarusAmz2Url;
     lazarusAmz2.innerHTML = `<span>📦</span> ${t.projects.lazarusAmz2Btn}`;
   }
+  // TaosBrain
+  setText('brain-title', t.projects.brainTitle);
+  setText('brain-sub', t.projects.brainSub);
+  setText('brain-desc', t.projects.brainDesc);
+  setHtml('brain-web-btn', `<span>🧠</span> ${t.projects.brainWebBtn}`);
+  setHtml('brain-gh-btn', `<span>🐙</span> ${t.projects.brainGhBtn}`);
 
   // 8. Contact
   setText('contact-tag', t.contact.tag);
