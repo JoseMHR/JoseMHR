@@ -29,7 +29,7 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>⚔️ Taos Game Maker</h3>
       <p>
         <img src="https://img.shields.io/badge/Godot_4-GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot 4" />
@@ -55,7 +55,7 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
         </a>
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🎮 Ecos de la Verdad (Echoes of Truth)</h3>
       <p>
         <img src="https://img.shields.io/badge/Genre-Tactical_JRPG-e11d48?style=flat-square" alt="Tactical JRPG" />
@@ -80,7 +80,9 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
         </a>
       </p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>📖 The Lazarus Saga (La Saga Lázaro)</h3>
       <p>
         <img src="https://img.shields.io/badge/Fantasy_%2F_Sci--Fi-Dark_Universe-8b5cf6?style=flat-square" alt="Genre" />
@@ -102,6 +104,27 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
         <br/>
         <a href="https://www.amazon.com/dp/B0HMF7GWZD" target="_blank" rel="noopener">
           <img src="https://img.shields.io/badge/Amazon-Book_2_(EN)-FF9900?style=flat-square&logo=amazon&logoColor=white" alt="Amazon Book 2" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 TaosBrain (IT Learning Hub)</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Areas-12_IT_Domains-38bdf8?style=flat-square" alt="12 IT Areas" />
+        <img src="https://img.shields.io/badge/Topics-158_Guides_%26_Cheatsheets-22c55e?style=flat-square" alt="158 Topics" />
+        <img src="https://img.shields.io/badge/Languages-6_(ES_·_EN_·_FR_·_IT_·_DE_·_PT)-f59e0b?style=flat-square" alt="6 Languages" />
+      </p>
+      <p>
+        Multi-language IT &amp; software engineering learning hub covering AI, Java/Spring, Architecture, DevOps, Cloud, Testing, and Business. Built as a fast, zero-dependency static platform with visual diagrams and interactive search.
+      </p>
+      <hr>
+      <p>
+        <a href="https://josemhr.github.io/TaosBrain/" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/badge/Web_Portal-Explore_TaosBrain-38bdf8?style=flat-square&logo=googlechrome&logoColor=white" alt="Explore TaosBrain" />
+        </a>
+        <br/>
+        <a href="https://github.com/JoseMHR/TaosBrain" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/badge/GitHub-Repository-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
         </a>
       </p>
     </td>
