@@ -129,6 +129,25 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📂 TaosDrive (Local Network File Sharing)</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.9+" />
+        <img src="https://img.shields.io/badge/Dependencies-0_(Stdlib_Only)-22c55e?style=flat-square" alt="Zero Dependencies" />
+        <img src="https://img.shields.io/badge/OS-Windows_%7C_macOS_%7C_Linux-0ea5e9?style=flat-square" alt="Cross-platform" />
+      </p>
+      <p>
+        Lightweight, zero-dependency Python server for sharing local folders across your LAN from any browser (PC, tablet, or mobile). Features 1-click launchers for Windows and macOS, automatic <code>Downloads</code> default folder, automatic LAN IP detection with 1-click URL copy, drag-and-drop file/folder uploads, and on-the-fly ZIP downloads.
+      </p>
+      <hr>
+      <p>
+        <a href="https://github.com/JoseMHR/TaosDrive" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/badge/GitHub-Repository-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
+        </a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---

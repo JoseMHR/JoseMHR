@@ -205,7 +205,11 @@ const translations = {
       brainSub: "Blog & Plataforma de Formación Tecnológica · Creador y Autor",
       brainDesc: "Plataforma educativa y blog técnico sobre Inteligencia Artificial, desarrollo Backend/Frontend, DevOps, arquitectura de software y negocio tecnológico. Diseñado como una guía moderna, visual y multilingüe.",
       brainWebBtn: "Visitar TaosBrain ↗",
-      brainGhBtn: "Repositorio GitHub ↗"
+      brainGhBtn: "Repositorio GitHub ↗",
+      driveTitle: "TaosDrive — Compartición en Red Local",
+      driveSub: "Servidor Ligero en Python (Stdlib) · Creador y Desarrollador",
+      driveDesc: "Aplicación minimalista en Python sin dependencias externas para compartir cualquier carpeta en red local desde el navegador. Arranque con doble clic en Windows y macOS, detección automática de IP local, subida por arrastrar y soltar y descarga en ZIP.",
+      driveGhBtn: "Repositorio GitHub ↗"
     },
     contact: {
       tag: "Contacto Directo",
@@ -409,7 +413,11 @@ const translations = {
       brainSub: "Tech Learning Blog & Knowledge Hub · Creator & Author",
       brainDesc: "Educational platform and technical knowledge hub covering Artificial Intelligence, Backend/Frontend development, DevOps, software architecture, and tech business. Designed as a modern, multi-language learning guide.",
       brainWebBtn: "Visit TaosBrain ↗",
-      brainGhBtn: "GitHub Repository ↗"
+      brainGhBtn: "GitHub Repository ↗",
+      driveTitle: "TaosDrive — Local Network File Sharing",
+      driveSub: "Lightweight Python Server (Stdlib) · Creator & Developer",
+      driveDesc: "Minimalist zero-dependency Python app to share any local folder across your LAN from the browser. Includes 1-click launchers for Windows and macOS, automatic LAN IP detection, drag-and-drop uploads, and ZIP folder downloads.",
+      driveGhBtn: "GitHub Repository ↗"
     },
     contact: {
       tag: "Direct Contact",
@@ -660,6 +668,11 @@ function setLanguage(lang) {
   setText('brain-desc', t.projects.brainDesc);
   setHtml('brain-web-btn', `<span>🧠</span> ${t.projects.brainWebBtn}`);
   setHtml('brain-gh-btn', `<span>🐙</span> ${t.projects.brainGhBtn}`);
+  // TaosDrive
+  setText('drive-title', t.projects.driveTitle);
+  setText('drive-sub', t.projects.driveSub);
+  setText('drive-desc', t.projects.driveDesc);
+  setHtml('drive-gh-btn', `<span>🐙</span> ${t.projects.driveGhBtn}`);
 
   // 8. Contact
   setText('contact-tag', t.contact.tag);
