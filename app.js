@@ -209,7 +209,12 @@ const translations = {
       driveTitle: "TaosDrive — Compartición en Red Local",
       driveSub: "Servidor Ligero en Python (Stdlib) · Creador y Desarrollador",
       driveDesc: "Aplicación minimalista en Python sin dependencias externas para compartir cualquier carpeta en red local desde el navegador. Arranque con doble clic en Windows y macOS, detección automática de IP local, subida por arrastrar y soltar y descarga en ZIP.",
-      driveGhBtn: "Repositorio GitHub ↗"
+      driveGhBtn: "Repositorio GitHub ↗",
+      lingoTitle: "TaosLingo — Aprende 8 Idiomas",
+      lingoSub: "Comparador & App Web de Idiomas · Creador y Desarrollador",
+      lingoDesc: "Aplicación web para aprender español, inglés, francés, italiano, alemán, japonés, coreano y chino comparándolos lado a lado. Incluye 2.392 conceptos, 135 temas, 30 diálogos en modo rol, 7 alfabetos, audio, repetición espaciada y modo offline.",
+      lingoWebBtn: "Visitar TaosLingo ↗",
+      lingoGhBtn: "Repositorio GitHub ↗"
     },
     contact: {
       tag: "Contacto Directo",
@@ -417,7 +422,12 @@ const translations = {
       driveTitle: "TaosDrive — Local Network File Sharing",
       driveSub: "Lightweight Python Server (Stdlib) · Creator & Developer",
       driveDesc: "Minimalist zero-dependency Python app to share any local folder across your LAN from the browser. Includes 1-click launchers for Windows and macOS, automatic LAN IP detection, drag-and-drop uploads, and ZIP folder downloads.",
-      driveGhBtn: "GitHub Repository ↗"
+      driveGhBtn: "GitHub Repository ↗",
+      lingoTitle: "TaosLingo — Learn 8 Languages",
+      lingoSub: "Side-by-Side Language Learning Web App · Creator & Developer",
+      lingoDesc: "Zero-dependency web app to learn Spanish, English, French, Italian, German, Japanese, Korean, and Mandarin side by side. Features 2,392 concepts, 135 topics, 30 role-play dialogues, 7 alphabets, audio, spaced repetition, and offline PWA mode.",
+      lingoWebBtn: "Visit TaosLingo ↗",
+      lingoGhBtn: "GitHub Repository ↗"
     },
     contact: {
       tag: "Direct Contact",
@@ -707,6 +717,12 @@ function setLanguage(lang) {
   setText('drive-sub', t.projects.driveSub);
   setText('drive-desc', t.projects.driveDesc);
   setHtml('drive-gh-btn', `<span>🐙</span> ${t.projects.driveGhBtn}`);
+  // TaosLingo
+  setText('lingo-title', t.projects.lingoTitle);
+  setText('lingo-sub', t.projects.lingoSub);
+  setText('lingo-desc', t.projects.lingoDesc);
+  setHtml('lingo-web-btn', `<span>🌍</span> ${t.projects.lingoWebBtn}`);
+  setHtml('lingo-gh-btn', `<span>🐙</span> ${t.projects.lingoGhBtn}`);
 
   // 8. Contact
   setText('contact-tag', t.contact.tag);

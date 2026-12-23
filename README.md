@@ -130,7 +130,7 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>📂 TaosDrive (Local Network File Sharing)</h3>
       <p>
         <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.9+" />
@@ -143,6 +143,27 @@ I am a Software Engineer and Senior Backend Architect with **+18 years of contin
       <hr>
       <p>
         <a href="https://github.com/JoseMHR/TaosDrive" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/badge/GitHub-Repository-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 TaosLingo (8-Language Learning App)</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Languages-8_(ES_·_EN_·_FR_·_IT_·_DE_·_JA_·_KO_·_ZH)-ff8fd0?style=flat-square" alt="8 Languages" />
+        <img src="https://img.shields.io/badge/Levels-CEFR_A1_%C2%B7_A2-a78bfa?style=flat-square" alt="A1 A2" />
+        <img src="https://img.shields.io/badge/PWA-Offline_·_0_Deps-3ecf8e?style=flat-square" alt="PWA Offline" />
+      </p>
+      <p>
+        Side-by-side language learning platform comparing 2,392 concepts across 8 languages (Spanish, English, French, Italian, German, Japanese, Korean, and Mandarin). Includes 135 topics, 30 role-play dialogues, 7 alphabets, spaced repetition, audio, and offline PWA support — zero dependencies.
+      </p>
+      <hr>
+      <p>
+        <a href="https://josemhr.github.io/TaosLingo/" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/badge/Web_Portal-Explore_TaosLingo-4fd6ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Explore TaosLingo" />
+        </a>
+        <br/>
+        <a href="https://github.com/JoseMHR/TaosLingo" target="_blank" rel="noopener">
           <img src="https://img.shields.io/badge/GitHub-Repository-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
         </a>
       </p>
@@ -226,3 +247,4 @@ Interested in discussing distributed backend architectures, mission-critical Jav
 - ⚔️ **Taos Game Maker:** [https://josemhr.github.io/TaosGameMaker/](https://josemhr.github.io/TaosGameMaker/)
 - 📖 **Saga Lázaro:** [https://josemhr.github.io/SagaLazaro/](https://josemhr.github.io/SagaLazaro/)
 - 🧠 **TaosBrain (IT & Tech Learning Hub):** [https://josemhr.github.io/TaosBrain/](https://josemhr.github.io/TaosBrain/)
+- 🌍 **TaosLingo (8-Language Learning App):** [https://josemhr.github.io/TaosLingo/](https://josemhr.github.io/TaosLingo/)
