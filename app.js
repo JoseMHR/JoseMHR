@@ -432,13 +432,47 @@ const translations = {
   }
 };
 
-// Current language (defaults to 'es' or saved preference)
-let currentLang = localStorage.getItem('cv_lang') || 'es';
+// Current language: ?lang= in the URL (indexable), then saved preference, then 'es'
+const urlLang = new URLSearchParams(location.search).get('lang');
+let currentLang = translations[urlLang] ? urlLang : (localStorage.getItem('cv_lang') || 'es');
+
+// SEO per language: title, description, html lang and canonical URL (?lang=en for English)
+const SITE_URL = 'https://josemhr.github.io/JoseMHR/';
+const SEO = {
+  es: {
+    title: 'José Manuel Heredia Reyes — Senior Backend Architect & Java Specialist',
+    description: 'CV de José Manuel Heredia Reyes, ingeniero de software y arquitecto backend senior: Java, Spring Boot, microservicios, cloud y automatización con IA. Proyectos para Santander, Inditex, Sopra Steria e ING.'
+  },
+  en: {
+    title: 'José Manuel Heredia Reyes — Senior Backend Architect & Java Specialist (CV)',
+    description: 'CV of José Manuel Heredia Reyes, software engineer and senior backend architect: Java, Spring Boot, microservices, cloud and AI automation. Projects for Santander, Inditex, Sopra Steria and ING.'
+  }
+};
+function applySeo(lang) {
+  document.documentElement.lang = lang;
+  document.title = SEO[lang].title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', SEO[lang].description);
+  const url = SITE_URL + (lang === 'en' ? '?lang=en' : '');
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.append(canonical);
+  }
+  canonical.href = url;
+  if (/^https?:$/.test(location.protocol)) {
+    const params = new URLSearchParams(location.search);
+    if (lang === 'en') params.set('lang', 'en'); else params.delete('lang');
+    const query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
+  }
+}
 
 function setLanguage(lang) {
   if (!translations[lang]) return;
   currentLang = lang;
   localStorage.setItem('cv_lang', lang);
+  applySeo(lang);
 
   // Update active button state
   document.querySelectorAll('.lang-btn').forEach(btn => {

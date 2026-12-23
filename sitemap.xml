@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://josemhr.github.io/JoseMHR/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/JoseMHR/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/JoseMHR/?lang=en"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/JoseMHR/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/JoseMHR/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/JoseMHR/?lang=en"/>
+  </url>
+  <url><loc>https://josemhr.github.io/JoseMHR/assets/docs/CV_Jose_Manuel_Heredia_Reyes.pdf</loc></url>
+  <url><loc>https://josemhr.github.io/JoseMHR/assets/docs/CV_Jose_Manuel_Heredia_Reyes_EN.pdf</loc></url>
+</urlset>

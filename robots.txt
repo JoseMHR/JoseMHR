@@ -1,0 +1,11 @@
+# robots.txt de josemhr.github.io (solo los buscadores lo leen en la raíz del dominio:
+# por eso vive aquí y no en cada proyecto)
+User-agent: *
+Allow: /
+
+
+Sitemap: https://josemhr.github.io/JoseMHR/sitemap.xml
+Sitemap: https://josemhr.github.io/SagaLazaro/sitemap.xml
+Sitemap: https://josemhr.github.io/TaosBrain/sitemap.xml
+Sitemap: https://josemhr.github.io/TaosLingo/sitemap.xml
+Sitemap: https://josemhr.github.io/TaosGameMaker/sitemap.xml
